@@ -8,19 +8,19 @@ recipe:
   cells:
     - name: ckb-cheque-script
       index: 0
-      tx_hash: "0x340c2603b2d42121f423c63d3b7b631b26da681526a86cb2fc0bbbda7486ab8b"
+      tx_hash: "0x56353f036c04b153eaa6ef31a8637fb673b255fa62becf1c253b00aace643ae1"
       occupied_capacity: 58414.0 (CKB)
       data_hash: "0x617bfa9727d99fbc094a485d14842128f4224260b62278412f44cf2951e512ba"
-      type_id: "0x2bb9fdc021c099d7eda2717f44c9c330f5c6cecfaa645b2e95dd0c6f85cd23f5"
+      type_id: "0x17340bcdef33d40b0ddaeb1a2f5152f579c7e08088977dfb600abf44049ff173"
     - name: secp256k1_blake2b_sighash_all_dual
       index: 0
-      tx_hash: "0xbec7984739582c5c47f6311a0d3d4ccf87dcfa05992a80f70fe87fd37a4e4475"
+      tx_hash: "0xf15d81696d1e2fd9e1e128ca95fb8ee3263e04961323ca1e74b8809cb4529828"
       occupied_capacity: 70765.0 (CKB)
       data_hash: "0xa01d57f854cc965cd8850c06691d666f933d8389d693266273bd6c47753cf447"
       type_id: ~
   dep_groups:
     - name: dep_group
-      tx_hash: "0x01c4636cef67992b016698ab9d79c19e901e7768f59d79efeec96c0af84c547e"
+      tx_hash: "0x2ebd890517f1a54f5f1a0084bd2111203266d6c321b190232f3ceaa322ef7fd5"
       index: 0
       occupied_capacity: 173.0 (CKB)
 ```
@@ -28,9 +28,9 @@ recipe:
 ### Cheque Script Info
 
 ```
-code_hash: 0x2bb9fdc021c099d7eda2717f44c9c330f5c6cecfaa645b2e95dd0c6f85cd23f5,
+code_hash: 0x17340bcdef33d40b0ddaeb1a2f5152f579c7e08088977dfb600abf44049ff173,
 hash_type: type,
 
-tx_hash: 0x01c4636cef67992b016698ab9d79c19e901e7768f59d79efeec96c0af84c547e,
+tx_hash: 0x2ebd890517f1a54f5f1a0084bd2111203266d6c321b190232f3ceaa322ef7fd5,
 index: 0,
 ```
