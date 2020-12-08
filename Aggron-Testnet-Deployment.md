@@ -10,36 +10,36 @@ recipe:
   cells:
     - name: ckb-cheque-script
       index: 0
-      tx_hash: "0x10a1d696312112a2f4cee2a280447fb13b4239901087164996128e6ce1afbe60"
+      tx_hash: "0xc6a4bad55e13d97531a120aef73b56079474ec992c48326e7674860938fdfe8f"
       occupied_capacity: 58414.0 (CKB)
       data_hash: "0x617bfa9727d99fbc094a485d14842128f4224260b62278412f44cf2951e512ba"
-      type_id: "0x84f8f61ce2bcfcaf3c698f42559454e395caf8777225b781505c747f41c18419"
+      type_id: "0x9d686cb685925cfc3dc7511ac64a33a7d15ec43a3ee9c76143965a9fcdc45f98"
     - name: secp256k1_blake2b_sighash_all_dual
       index: 0
-      tx_hash: "0x8eb721daad760938911ea2db531a8f6eb3d1016a743c6f6516a8c980cef2e909"
+      tx_hash: "0xbcfe4c25be878dbeb31bafc508aac0f0b642d1d9096600404fc4e8dd7e2697d9"
       occupied_capacity: 70765.0 (CKB)
       data_hash: "0xa01d57f854cc965cd8850c06691d666f933d8389d693266273bd6c47753cf447"
       type_id: ~
   dep_groups:
     - name: dep_group
-      tx_hash: "0xa0b5111fcd394daaadb31769754bcc5599b30878ffbf0a8aabfe4d4de6dc533a"
+      tx_hash: "0x6d892f6cd2d1f12966b764ec1557406466ba99289f9d3c2a5e08e4f5b9f626a6"
       index: 0
       occupied_capacity: 173.0 (CKB)
 Confirm deployment? (Yes/No)
-yes   
+yes
 Password: 
-(1/3) Sending tx 10a1d696312112a2f4cee2a280447fb13b4239901087164996128e6ce1afbe60
-(2/3) Sending tx 8eb721daad760938911ea2db531a8f6eb3d1016a743c6f6516a8c980cef2e909
-(3/3) Sending tx a0b5111fcd394daaadb31769754bcc5599b30878ffbf0a8aabfe4d4de6dc533a
+(1/3) Sending tx c6a4bad55e13d97531a120aef73b56079474ec992c48326e7674860938fdfe8f
+(2/3) Sending tx bcfe4c25be878dbeb31bafc508aac0f0b642d1d9096600404fc4e8dd7e2697d9
+(3/3) Sending tx 6d892f6cd2d1f12966b764ec1557406466ba99289f9d3c2a5e08e4f5b9f626a6
 Deployment complete
 ```
 
 ### Cheque Script Info
 
 ```
-code_hash: 0x84f8f61ce2bcfcaf3c698f42559454e395caf8777225b781505c747f41c18419,
-hash_type: type,
+code_hash: 0x9d686cb685925cfc3dc7511ac64a33a7d15ec43a3ee9c76143965a9fcdc45f98,
+hash_type: type
 
-tx_hash: 0xa0b5111fcd394daaadb31769754bcc5599b30878ffbf0a8aabfe4d4de6dc533a,
-index: 0,
+tx_hash: 0x6d892f6cd2d1f12966b764ec1557406466ba99289f9d3c2a5e08e4f5b9f626a6,
+index: 0
 ```
