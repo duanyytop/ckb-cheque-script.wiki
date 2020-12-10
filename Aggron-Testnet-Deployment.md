@@ -1,4 +1,4 @@
-### Deployment information on dev chain:
+### Deployment information on Aggron Testnet:
 ```
 Deployment plan:
 ---
